@@ -1,0 +1,6 @@
+{
+  "name": "rattle_huffman_formal",
+  "mounts": {
+    "std": "../.antt-std"
+  }
+}
